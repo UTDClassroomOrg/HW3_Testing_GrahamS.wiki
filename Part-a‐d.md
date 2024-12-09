@@ -14,7 +14,7 @@ Functional Test Cases <br>
 
 ### part c
 Partition test cases: <br>
-partition 1: k is less than the array length <br>
+*partition 1:* k is less than the array length <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Ex: k = 2, list = {4,5,6} output = (4+5) / 2 = 4 <br>
 partition 2: k is greater than or equal to the array length <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Ex: k = 4, list = {7,8,9} output = (7+8+9) / 3 = 8 <br>
