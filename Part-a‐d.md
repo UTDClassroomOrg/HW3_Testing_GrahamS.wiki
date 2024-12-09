@@ -26,3 +26,11 @@ The average function computes the average of the first 'k' elements in an interg
 
 ### part d
 **Boundary Value Test Cases:** <br>
+**Boundary 1:** single element in the list <br>
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; k = 1, list = {42}, Expected output = 42 <br>
+**Boundary 2:** k = list.length <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; k = 3, list = {1,2,3}, Expected output = 2 <br>
+**Boundary 3:** k = 0 <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; k = 0, list = {1,2,3}, Expected output = 0 <br>
+**Boundary 4:** Empty list <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; k = 1 list = {}, Expected output = 0 <br>
