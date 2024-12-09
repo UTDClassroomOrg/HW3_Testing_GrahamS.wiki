@@ -17,11 +17,11 @@ Partition test cases: <br>
 partition 1: k is less than the array length <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Ex: k = 2, list = {4,5,6} output = (4+5) / 2 = 4 <br>
 partition 2: k is greater than or equal to the array length <br>
- Ex: k = 4, list = {7,8,9} output = (7+8+9) / 3 = 8 <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Ex: k = 4, list = {7,8,9} output = (7+8+9) / 3 = 8 <br>
 partition 3: empty array <br>
- Ex: k = 1, list = {} output = 0 <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Ex: k = 1, list = {} output = 0 <br>
 partition 4: k is zero <br>
- Ex: k = 0, list = {4,5,6} output = 0 <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Ex: k = 0, list = {4,5,6} output = 0 <br>
 
 
 ### part d
